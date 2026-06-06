@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuralEdge AI — Intelligent Solutions</title>
+
+  <!-- Font Awesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- Google Fonts: Sora (headings) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========================================
+       NAVIGATION BAR
+       Sticky top nav with logo, links, CTA
+  ======================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+
+      <!-- Logo -->
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-brain"></i>
+        Neural<span>Edge</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-nav">Get Started</a>
+      </nav>
+
+      <!-- Hamburger Menu (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+
+  <!-- ========================================
+       HERO SECTION
+       Main headline, CTA buttons, illustration
+  ======================================== -->
+  <section class="hero" id="home">
+    <div class="container hero-container">
+
+      <!-- Left: Text Content -->
+      <div class="hero-content fade-in">
+        <span class="hero-badge">
+          <i class="fa-solid fa-sparkles"></i> Next-Gen Artificial Intelligence
+        </span>
+        <h1 class="hero-title">
+          Build Smarter.<br />
+          Scale <span class="highlight">Faster.</span><br />
+          Grow Further.
+        </h1>
+        <p class="hero-subtitle">
+          NeuralEdge empowers businesses with cutting-edge AI tools —
+          automate workflows, unlock deep insights, and accelerate growth
+          without writing a single line of code.
+        </p>
+        <div class="hero-buttons">
+          <a href="#features" class="btn btn-primary">Explore Features</a>
+          <a href="#about" class="btn btn-outline">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Right: Illustration Placeholder -->
+      <div class="hero-illustration fade-in-delay">
+        <div class="illustration-box">
+          <i class="fa-solid fa-brain illustration-icon"></i>
+          <div class="orbit orbit-1">
+            <span class="orbit-dot"><i class="fa-solid fa-robot"></i></span>
+          </div>
+          <div class="orbit orbit-2">
+            <span class="orbit-dot"><i class="fa-solid fa-chart-line"></i></span>
+          </div>
+          <div class="orbit orbit-3">
+            <span class="orbit-dot"><i class="fa-solid fa-bolt"></i></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       ABOUT SECTION
+       Company description, mission, vision
+  ======================================== -->
+  <section class="about section-padding" id="about">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="section-label">Who We Are</p>
+        <h2 class="section-title">Redefining Business with AI</h2>
+      </div>
+
+      <!-- Two-column layout -->
+      <div class="about-grid">
+
+        <div class="about-text">
+          <p>
+            Founded in 2021, NeuralEdge AI is a technology startup building
+            enterprise-grade artificial intelligence solutions that are accessible
+            to businesses of every size. We bridge the gap between complex AI
+            research and real-world business impact.
+          </p>
+          <p>
+            Our platform requires no technical expertise — just connect your
+            data and let NeuralEdge do the rest. From intelligent automation
+            to predictive analytics, we cover every dimension of modern AI.
+          </p>
+          <a href="#features" class="btn btn-primary" style="margin-top: 1.5rem;">
+            See What We Offer
+          </a>
+        </div>
+
+        <div class="about-cards">
+          <!-- Mission Card -->
+          <article class="about-card">
+            <div class="about-card-icon">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <h3>Our Mission</h3>
+            <p>
+              To democratize artificial intelligence — making powerful AI tools
+              available and understandable for every business, not just Fortune 500s.
+            </p>
+          </article>
+
+          <!-- Vision Card -->
+          <article class="about-card">
+            <div class="about-card-icon">
+              <i class="fa-solid fa-eye"></i>
+            </div>
+            <h3>Our Vision</h3>
+            <p>
+              A world where every business decision is informed by intelligent,
+              real-time data — leading to better outcomes for companies and communities.
+            </p>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       FEATURES SECTION
+       6 feature cards with icons and hover effects
+  ======================================== -->
+  <section class="features section-padding" id="features">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="section-label">What We Offer</p>
+        <h2 class="section-title">Powerful Features Built for Scale</h2>
+        <p class="section-desc">
+          Everything your business needs to harness the power of AI — in one platform.
+        </p>
+      </div>
+
+      <!-- 6 Feature Cards Grid -->
+      <div class="features-grid">
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <h3>AI Automation</h3>
+          <p>Automate repetitive tasks and entire workflows with intelligent AI agents that learn and adapt.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i class="fa-solid fa-chart-pie"></i>
+          </div>
+          <h3>Smart Analytics</h3>
+          <p>Turn raw data into actionable insights with real-time dashboards and predictive models.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3>Enterprise Security</h3>
+          <p>Bank-grade encryption, role-based access, and compliance with GDPR, SOC 2, and ISO 27001.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i class="fa-solid fa-plug"></i>
+          </div>
+          <h3>Easy Integrations</h3>
+          <p>Connect with 200+ tools including Slack, Salesforce, HubSpot, and your custom APIs.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i class="fa-solid fa-language"></i>
+          </div>
+          <h3>NLP Processing</h3>
+          <p>Understand and process natural language — from customer feedback to support tickets.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+          </div>
+          <h3>Cloud Native</h3>
+          <p>Deployed on scalable cloud infrastructure — spin up in minutes, scale to millions of users.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       STATISTICS SECTION
+       Key numbers displayed in stat cards
+  ======================================== -->
+  <section class="stats section-padding">
+    <div class="container">
+
+      <div class="stats-grid">
+
+        <div class="stat-card">
+          <i class="fa-solid fa-users stat-icon"></i>
+          <h3 class="stat-number">10K+</h3>
+          <p class="stat-label">Happy Users</p>
+        </div>
+
+        <div class="stat-card">
+          <i class="fa-solid fa-globe stat-icon"></i>
+          <h3 class="stat-number">50+</h3>
+          <p class="stat-label">Countries Served</p>
+        </div>
+
+        <div class="stat-card">
+          <i class="fa-solid fa-server stat-icon"></i>
+          <h3 class="stat-number">99.9%</h3>
+          <p class="stat-label">Uptime Guarantee</p>
+        </div>
+
+        <div class="stat-card">
+          <i class="fa-solid fa-headset stat-icon"></i>
+          <h3 class="stat-number">24/7</h3>
+          <p class="stat-label">Expert Support</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       SERVICES / BENEFITS SECTION
+       Three benefit cards
+  ======================================== -->
+  <section class="services section-padding">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="section-label">Why Choose Us</p>
+        <h2 class="section-title">Three Pillars of Our Platform</h2>
+      </div>
+
+      <div class="services-grid">
+
+        <article class="service-card">
+          <div class="service-img">
+            <i class="fa-solid fa-gears"></i>
+          </div>
+          <h3>AI Automation</h3>
+          <p>
+            From data entry to complex decision trees — our AI handles it all,
+            freeing your team for high-value strategic work.
+          </p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Workflow automation</li>
+            <li><i class="fa-solid fa-check"></i> Intelligent scheduling</li>
+            <li><i class="fa-solid fa-check"></i> Self-learning models</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--featured">
+          <div class="featured-badge">Most Popular</div>
+          <div class="service-img">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3>Smart Analytics</h3>
+          <p>
+            Real-time data visualization and AI-powered forecasting to help
+            you make better decisions faster than your competition.
+          </p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Live dashboards</li>
+            <li><i class="fa-solid fa-check"></i> Predictive analytics</li>
+            <li><i class="fa-solid fa-check"></i> Custom reporting</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <div class="service-img">
+            <i class="fa-solid fa-rocket"></i>
+          </div>
+          <h3>Business Growth</h3>
+          <p>
+            AI-driven recommendations for marketing, sales, and operations
+            that directly translate into measurable revenue growth.
+          </p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Growth forecasting</li>
+            <li><i class="fa-solid fa-check"></i> Customer segmentation</li>
+            <li><i class="fa-solid fa-check"></i> Revenue optimization</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       TESTIMONIALS SECTION
+       Three customer testimonial cards
+  ======================================== -->
+  <section class="testimonials section-padding">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="section-label">What People Say</p>
+        <h2 class="section-title">Trusted by Teams Worldwide</h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <article class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "NeuralEdge cut our customer support workload by 60% in just three months.
+            The AI automation is genuinely impressive — it handles complex queries we
+            thought only humans could manage."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="author-info">
+              <strong>Priya Sharma</strong>
+              <span>Head of Operations, TechNova India</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card testimonial-card--featured">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "The analytics dashboard alone is worth it. We finally have a clear
+            view of what's working and what isn't. Revenue grew 35% after we
+            started using NeuralEdge's recommendations."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="author-info">
+              <strong>Marcus Liu</strong>
+              <span>CEO, Growthify Singapore</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "Integration was seamless — up and running in an afternoon. The
+            support team is always available and genuinely helpful. Highly
+            recommend for any mid-size business."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="author-info">
+              <strong>Aisha Patel</strong>
+              <span>Product Manager, Nexus Labs UK</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       CONTACT SECTION
+       Name, email, message fields + submit button
+  ======================================== -->
+  <section class="contact section-padding" id="contact">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title">Let's Start a Conversation</h2>
+        <p class="section-desc">
+          Have questions or want a demo? Fill the form and our team will
+          get back to you within 24 hours.
+        </p>
+      </div>
+
+      <div class="contact-wrapper">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <div class="contact-detail">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <strong>Email Us</strong>
+              <span>hello@neuraledge.ai</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Call Us</strong>
+              <span>+91 98765 43210</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Office</strong>
+              <span>Cyber Hub, Gurugram, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form (design only — no backend) -->
+        <div class="contact-form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="e.g. Nishant Kumar" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell us about your project..."></textarea>
+          </div>
+          <button type="button" class="btn btn-primary btn-full">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       FOOTER
+       Logo, quick links, social icons, copyright
+  ======================================== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <i class="fa-solid fa-brain"></i>
+            Neural<span>Edge</span>
+          </a>
+          <p>
+            Empowering businesses with intelligent AI solutions.
+            Built for today. Ready for tomorrow.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links -->
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">AI Automation</a></li>
+            <li><a href="#">Smart Analytics</a></li>
+            <li><a href="#">Business Growth</a></li>
+            <li><a href="#">Integrations</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal Links -->
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2025 NeuralEdge AI. All rights reserved.</p>
+        <p>Made with <i class="fa-solid fa-heart" style="color: var(--accent);"></i> for Oasis Infobyte Internship</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ========================================
+       JAVASCRIPT
+       Hamburger menu toggle + sticky navbar + smooth scroll
+  ======================================== -->
+  <script>
+    // --- Hamburger menu toggle ---
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+
+    // Close mobile menu when a link is clicked
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        hamburger.classList.remove('active');
+      });
+    });
+
+    // --- Sticky navbar: add shadow when scrolled ---
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  </script>
+
+</body>
+</html>
